@@ -9,7 +9,8 @@ Packages to install:
 * platformio-ide-terminal
 * linter-flake8 
 * python-autopep8
-* Theme - dropkick dark 
+* Theme - Styri
+* * * Edit editor.less - darken(@syntax-background-color, 12%);
 
 Editor Settings:
 * Show indent guide in Editor settings
